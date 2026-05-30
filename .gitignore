@@ -1,0 +1,36 @@
+# Build
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+
+# Maven local settings (contains credentials)
+.settings/
+.mvn/
+
+# Environment files
+.env
+.env.*
+
+# Secrets / config
+application-local.properties
+application-local.yml
